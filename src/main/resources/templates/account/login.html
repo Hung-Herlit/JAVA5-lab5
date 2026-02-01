@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Login</title>
+</head>
+
+<body>
+    <h3>Login Form</h3>
+    <h4 th:text="${message}" style="color:red"></h4>
+    <form action="/account/login" method="post">
+        Username: <input name="username" th:value="${username}"><br>
+        Password: <input name="password" type="password"><br>
+        <input type="checkbox" name="remember" value="true"> Remember me?<br>
+        <button>Login</button>
+    </form>
+</body>
+
+</html>
